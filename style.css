@@ -292,3 +292,8 @@ html[dir="rtl"] .feature-block.reverse .feature-devices{order:1}
 .actions .button,.client-actions .button{width:100%}
 .section{padding:76px 0}
 }
+
+/* Availability, pricing and subscription */
+.availability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.availability-grid article{padding:24px;border:1px solid rgba(255,255,255,.09);border-radius:18px;background:linear-gradient(145deg,rgba(16,30,45,.75),rgba(9,19,30,.9))}.availability-grid h3{margin:0 0 8px}.availability-grid p{margin:0 0 12px;color:var(--muted)}.pricing-band{background:linear-gradient(135deg,#0b1b2b,#08121d);border-block:1px solid var(--line)}.price-card{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;padding:clamp(24px,5vw,44px);border:1px solid rgba(131,213,228,.32);border-radius:22px;background:rgba(16,30,45,.75)}.price-card .price{font-size:clamp(2.5rem,6vw,4rem);line-height:1}.price-card p{max-width:560px;color:var(--muted)}.price-card .check-list{margin:0}.join-steps{grid-template-columns:repeat(4,minmax(0,1fr))}.join-steps article{min-height:290px}.join-steps article:last-child::before{display:none}
+@media(max-width:850px){.availability-grid{grid-template-columns:1fr}.price-card{grid-template-columns:1fr}.join-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.join-steps{grid-template-columns:1fr}}
